@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .Main{
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(to left, rgb(216, 24, 24),violet);
+            position: relative;
+        }
+        .Sub1
+        {
+            width: 35vw;
+            height: 70vh;
+            background-color: violet;
+            position: absolute;
+            top: 15vh;
+            left: 10vw;
+        }
+        .Sub1 img{
+            width: 100%;
+            height: 100%;
+            border: 3px solid white;
+            border-radius: 10px;
+        }
+        .Sub2
+        {
+            transition: all ease-in-out 2s;
+            width: 35vw;
+            height: 70vh;
+            position: absolute;
+            top: 15vh;
+            right: 10vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: x-large;
+            border: 3px silver solid;
+            color: white;
+            border-radius: 10px;
+        }
+        .Sub2 input {
+            width: 300px;
+            height: 50px;
+            border-radius: 10px;
+            
+        }
+        .Sub2 button{
+            width: 300px;
+            height: 40px;
+            background-color: black;
+            color: white;
+            border: 3px solid white;
+            border-radius: 10px;
+            font-size: large;
+        }
+        ::placeholder{
+            font-size: large;
+            padding-left: 30px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="Main">
+        <div class="Sub1">
+            <img src="product.jpg" alt="Watch">
+        </div>
+        <div class="Sub2">
+            <h1>Login Here</h1>
+            <form>
+                <input type="email" placeholder="Enter the E-mail">
+                <br><br>
+                <input type="number" placeholder="Enter the Phone number">
+                <br><br>
+                <button>Sign In</button>
+            </form>
+        </div>
+
+    </div>
+</body>
+</html>
